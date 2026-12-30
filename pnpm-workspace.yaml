@@ -122,13 +122,13 @@ catalog:
   # Runtime deps
   graphql: ^16.9.0
   zod: ^4.6.7
-  axios: 1.21.1
+  axios: 1.22.0
   dotenv: 16.6.0
   date-fns: ^3.6.0
   lodash: 4.18.1
   lodash-es: 4.18.1
-  hono: 4.12.25
-  '@hono/node-server': 2.1.3
+  hono: 4.13.26
+  '@hono/node-server': 2.1.6
   pino: ^9.0.0
 
   # Types
